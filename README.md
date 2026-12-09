@@ -47,7 +47,6 @@
 10. [Results & Conclusion](#-results--conclusion)
 11. [Limitations](#-limitations)
 12. [Future Work](#-future-work)
-13. [Author](#-author)
 
 ---
 
@@ -552,12 +551,6 @@ Indian_road_accident_project/
 
 ---
 
-## 👤 Author
-
-**Lokesh Lohar**
-- Email: removed@example.com 
-- LinkedIn: www.linkedin.com/in/loharlokesh
-- GitHub: https://github.com/lokeshdata
 
 
 ⭐ If you found this project useful, consider giving the repository a star!
